@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/anandprakash3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/anandit7"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://x.com/x_anandp"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://github.com/OsmosysSoftware"><img src="https://img.shields.io/badge/Osmosys-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Osmosys on GitHub"/></a>
   <img src="https://img.shields.io/badge/Hyderabad,_India-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Hyderabad, India"/>
 </p>
